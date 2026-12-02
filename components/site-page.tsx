@@ -260,6 +260,10 @@ export function SitePage({ locale }: { locale: Locale }) {
         <div className="mx-auto flex max-w-7xl flex-col gap-4 px-5 py-8 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between sm:px-8">
           <p>{copy.footer}</p><p className="flex items-center gap-2"><Code2 className="size-4" /> {copy.footerTech}</p>
         </div>
+        <nav className="mx-auto flex max-w-7xl flex-wrap gap-x-4 gap-y-2 px-5 pb-6 text-sm text-muted-foreground sm:px-8">
+          <a className="hover:underline" href={`https://www.linkai.work${pagePath}/roll`}>{locale === "zh" ? "了解 Roll 模拟器" : "About Roll Simulator"}</a>
+          <a className="hover:underline" href={`https://www.linkai.work${pagePath}`}>Link AI</a>
+        </nav>
       </footer>
     </main>
   );
